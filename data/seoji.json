@@ -1444,7 +1444,7 @@
     "title": "누가 내 치즈를 옮겼을까? + 내 치즈는 어디에서 왔을까?",
     "author": "스펜서 존슨",
     "reason": "isbn13 없음",
-    "fetchedAt": "2026-11-30"
+    "fetchedAt": "2026-12-01"
   },
   "y102488221": {
     "ok": true,
@@ -3965,5 +3965,17 @@
     "pubDate": "20250707",
     "description": "",
     "fetchedAt": "2026-11-27"
+  },
+  "y141181598": {
+    "ok": true,
+    "title": "허변의 놓치면 호구 되는 최소한의 법률상식",
+    "author": "허윤",
+    "isbn13": "9791170436065",
+    "seojiTitle": "(허변의 놓치면 호구되는) 최소한의 법률상식",
+    "seojiAuthor": "허윤 지음",
+    "publisher": "원앤원북스",
+    "pubDate": "20250115",
+    "description": "",
+    "fetchedAt": "2026-12-01"
   }
 }
